@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yaseen Bangash — Software Developer</title>
+<meta name="claude:search" content="A personal portfolio and digital resume for a computer science student seeking a software development engineer role. Visitors can read the summary, skills, academic projects in machine learning and image security, education, certifications and contact links. Frosted-glass panels over a purple dusk sky with mountain silhouettes and a glowing orb, printable as a resume.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2A1F45;--muted:#5E5480;--accent:#7B3FE4;--glass:rgba(255,255,255,.55);--edge:rgba(255,255,255,.7);--chip:rgba(123,63,228,.12);
+--s1:#F3C7DD;--s2:#C9B3EE;--s3:#8E7CC9;--m1:#6E5BA8;--m2:#4E3F82;--m3:#33285C;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#F1ECFF;--muted:#B6A9D8;--accent:#B98CFF;--glass:rgba(28,20,48,.62);--edge:rgba(190,160,255,.18);--chip:rgba(185,140,255,.14);
+--s1:#C77BA8;--s2:#5B3E8E;--s3:#1E1638;--m1:#3B2C66;--m2:#271D47;--m3:#160F2B;color-scheme:dark}}
+:root[data-theme="dark"]{--ink:#F1ECFF;--muted:#B6A9D8;--accent:#B98CFF;--glass:rgba(28,20,48,.62);--edge:rgba(190,160,255,.18);--chip:rgba(185,140,255,.14);
+--s1:#C77BA8;--s2:#5B3E8E;--s3:#1E1638;--m1:#3B2C66;--m2:#271D47;--m3:#160F2B;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 80px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--s3);color:var(--ink);font:400 16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+.sky{position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at 30% 10%,var(--s1),transparent 60%),linear-gradient(180deg,var(--s2) 0%,var(--s3) 75%)}
+.sky svg{position:absolute;bottom:0;width:100%;height:55vh}
+h1,h2,h3{font-family:Sora,"Segoe UI",system-ui,sans-serif;line-height:1.15;margin:0}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.glass{background:var(--glass);border:1px solid var(--edge);backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);border-radius:22px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--glass);backdrop-filter:blur(18px)}
+header{position:sticky;top:calc(env(safe-area-inset-top,0px) + 12px);z-index:5;max-width:1000px;margin:12px auto 0;padding:0 16px}
+nav{display:flex;gap:20px;align-items:center;padding:10px 18px;overflow-x:auto;border-radius:999px}
+nav a{color:var(--muted);text-decoration:none;font-size:.92rem;white-space:nowrap}
+nav a:hover{color:var(--ink)}
+nav .me{font-family:Sora,sans-serif;font-weight:700;color:var(--ink);margin-right:auto}
+main{max-width:1000px;margin:auto;padding:0 16px}
+.hero{text-align:center;padding:80px 20px 64px}
+.orb{width:120px;height:120px;margin:0 auto 28px;border-radius:50%;display:grid;place-items:center;font:700 2rem Sora,sans-serif;color:#fff;
+background:radial-gradient(circle at 32% 28%,#fff 0,#E3B8FF 12%,#8A4DF0 45%,#2B1A6B 80%);box-shadow:0 0 60px rgba(160,100,255,.7),inset 0 -10px 30px rgba(20,0,60,.6);animation:glow 4s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 0 90px rgba(190,130,255,.9),inset 0 -10px 30px rgba(20,0,60,.6)}}
+@media (prefers-reduced-motion:reduce){.orb{animation:none}}
+.hero h1{font-size:clamp(2.4rem,8vw,4.4rem);letter-spacing:-.03em}
+.role{font-size:1.15rem;margin:16px auto 6px;max-width:34em}
+.where{color:var(--muted);margin:0 0 30px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.btn{padding:10px 20px;border-radius:999px;text-decoration:none;color:var(--ink);font-weight:500;font-size:.95rem}
+.btn.main{background:linear-gradient(135deg,#9B5CFF,#6A2FD6);color:#fff;border:0;box-shadow:0 6px 24px rgba(123,63,228,.45)}
+section{padding:32px;margin-bottom:22px}
+section>h2{font-size:1.5rem;margin-bottom:20px}
+.about p{max-width:46em;margin:0}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px 32px}
+.skills h3{font-size:.98rem;margin-bottom:8px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+.tags li{background:var(--chip);border:1px solid var(--edge);padding:3px 11px;border-radius:999px;font-size:.86rem}
+.proj{border:1px solid var(--edge);border-radius:18px;padding:24px;margin-bottom:16px;display:grid;grid-template-columns:1fr 170px;gap:26px;background:var(--chip)}
+.proj:last-child{margin-bottom:0}
+.proj h3{font-size:1.2rem;margin-bottom:12px}
+.proj ul:not(.tags){margin:0 0 14px;padding-left:20px}
+.proj li{margin-bottom:6px}
+.result b{display:block;font:700 2rem/1.1 Sora,sans-serif;background:linear-gradient(135deg,#C59BFF,#7B3FE4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.result small{display:block;color:var(--muted);margin-bottom:14px}
+.row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid var(--edge)}
+.row:last-child{border-bottom:0}
+.row h3{font-size:1.02rem}
+.row p{margin:2px 0 0;color:var(--muted)}
+.badge{align-self:center;font-size:.8rem;padding:4px 12px;border-radius:999px;background:var(--chip);border:1px solid var(--edge);color:var(--accent);font-weight:500;white-space:nowrap}
+.contact{text-align:center}
+.contact p{max-width:34em;margin:0 auto 14px}
+footer{text-align:center;padding:16px 16px 40px;color:var(--muted);font-size:.85rem}
+@media (max-width:680px){.proj{grid-template-columns:1fr}section{padding:22px}.hero{padding:56px 8px 44px}}
+@media print{.sky,header,.btns{display:none}body{background:#fff;color:#000;font-size:11pt}.glass{background:none;border:0;backdrop-filter:none}section{padding:8px 0;break-inside:avoid}.orb{display:none}.hero{padding:0;text-align:left}.result b{color:#000;background:none}}
+</style>
+</head>
+<body>
+<div class="sky" aria-hidden="true"><svg viewBox="0 0 1440 600" preserveAspectRatio="none"><path fill="var(--m1)" d="M0 330 220 180 380 290 560 120 760 300 940 160 1120 280 1300 170 1440 240V600H0Z"/><path fill="var(--m2)" d="M0 420 180 300 360 400 600 260 820 410 1040 290 1260 400 1440 330V600H0Z"/><path fill="var(--m3)" d="M0 500 260 420 520 500 760 430 1000 510 1240 440 1440 490V600H0Z"/></svg></div>
+<header><nav class="glass">
+<a class="me" href="#top">Yaseen Bangash</a>
+<a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+</nav></header>
+<main id="top">
+<div class="hero">
+<div class="orb">YB</div>
+<h1>Yaseen Bangash</h1>
+<p class="role">Computer Science undergraduate building web apps with React and Java, with applied research in machine learning and information security.</p>
+<p class="where">Hyderabad, India · Open to Software Development Engineer roles</p>
+<div class="btns">
+<a class="btn main" href="mailto:yaseenbangash66@gmail.com">Email me</a>
+<a class="btn glass" href="https://github.com/Yaseenbangash" target="_blank" rel="noopener">GitHub</a>
+<a class="btn glass" href="https://linkedin.com/in/bangash-yaseen-9a051a361" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+</div>
+
+<section id="about" class="about glass"><h2>About</h2>
+<p>I’m a detail-oriented B.Tech CSE student with a solid base in Java, data structures and algorithms, OOP, DBMS and operating systems. I’ve built web applications with React.js and RESTful services, and worked on research projects in NLP and secure image processing. I’m looking to join a team where I can write reliable, scalable software and keep growing as an engineer.</p>
+</section>
+
+<section id="skills" class="glass"><h2>Skills</h2>
+<div class="skills">
+<div><h3>Languages</h3><ul class="tags"><li>Java</li><li>JavaScript (ES6+)</li><li>Python</li><li>SQL</li></ul></div>
+<div><h3>Frontend</h3><ul class="tags"><li>React.js</li><li>Context API</li><li>HTML5</li><li>CSS3</li><li>Responsive design</li></ul></div>
+<div><h3>Backend</h3><ul class="tags"><li>REST API design</li><li>Spring Boot (learning)</li><li>Node.js (fundamentals)</li></ul></div>
+<div><h3>Data and cloud</h3><ul class="tags"><li>Microsoft SQL Server</li><li>Microsoft Azure</li></ul></div>
+<div><h3>Tools</h3><ul class="tags"><li>Git</li><li>GitHub</li><li>VS Code</li><li>Eclipse</li></ul></div>
+<div><h3>CS fundamentals</h3><ul class="tags"><li>DSA</li><li>OOP</li><li>DBMS</li><li>Operating systems</li></ul></div>
+</div>
+</section>
+
+<section id="projects" class="glass"><h2>Projects</h2>
+<article class="proj"><div>
+<h3>Adverse event forecasting with NLP data augmentation</h3>
+<ul>
+<li>Built an NLP augmentation model to fix class imbalance in healthcare data.</li>
+<li>Generated synthetic patient records using Word2Vec embeddings and cosine similarity.</li>
+<li>Improved minority-class prediction, evaluated with accuracy, precision, recall and F1-score.</li>
+</ul>
+<ul class="tags"><li>Python</li><li>NLP</li><li>Machine learning</li><li>Word2Vec</li></ul>
+</div><div class="result"><b>1.5M+</b><small>healthcare records processed</small></div></article>
+<article class="proj"><div>
+<h3>Reversible data hiding in encrypted images</h3>
+<ul>
+<li>Hid data inside encrypted images with fully lossless recovery of the original.</li>
+<li>Used edge-directed prediction and multi-MSB self-prediction to raise embedding capacity.</li>
+<li>Compressed location maps with JBIG to free extra space, beating several established methods.</li>
+</ul>
+<ul class="tags"><li>Python</li><li>Image processing</li><li>Encryption</li><li>JBIG</li></ul>
+</div><div class="result"><b>4.240</b><small>bpp on BOSSBase</small><b>4.088</b><small>bpp on BOWS-2</small></div></article>
+</section>
+
+<section id="education" class="glass"><h2>Education and certifications</h2>
+<div class="row"><div><h3>B.Tech, Computer Science and Engineering</h3><p>Shadan College of Engineering and Technology (JNTUH), Hyderabad · CGPA 7.3/10</p></div><span class="badge">2023 – 2027</span></div>
+<div class="row"><div><h3>Data Analytics Internship</h3><p>MakeSkilled</p></div><span class="badge">Certificate coming soon</span></div>
+<div class="row"><div><h3>Microsoft Certified: Azure Fundamentals (AZ-900)</h3><p>Microsoft</p></div><span class="badge">In progress</span></div>
+</section>
+
+<section id="contact" class="contact glass"><h2>Let’s work together</h2>
+<p>I’m open to internships and full-time software roles. The fastest way to reach me is email.</p>
+<p><a href="mailto:yaseenbangash66@gmail.com">yaseenbangash66@gmail.com</a><br><a href="tel:+917780312292">+91 77803 12292</a></p>
+<div class="btns"><a class="btn main" href="mailto:yaseenbangash66@gmail.com">Email me</a><a class="btn glass" href="https://github.com/Yaseenbangash" target="_blank" rel="noopener">GitHub</a><a class="btn glass" href="https://linkedin.com/in/bangash-yaseen-9a051a361" target="_blank" rel="noopener">LinkedIn</a></div>
+</section>
+</main>
+<footer>© 2026 Yaseen Bangash</footer>
+</body>
+</html>
